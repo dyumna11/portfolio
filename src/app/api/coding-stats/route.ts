@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-
+import { Analytics } from "@vercel/analytics/next"
 export const dynamic = 'force-dynamic';
 
 export async function GET() {
