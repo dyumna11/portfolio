@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dyumna Negi portfolio</title>
+<meta name="description" content="Dyumna Negi: third-year ECE student at IIIT Jabalpur building machine learning and full-stack software. Projects, research, achievements and contact.">
+<meta property="og:title" content="Dyumna Negi | Software Engineer">
+<meta property="og:description" content="Third-year ECE student at IIIT Jabalpur building ML and full-stack software. Open to software engineering internships.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Karla:wght@400;500;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1519);--ink:light-dark(#16211c,#e8eee9);--mut:light-dark(#56625c,#a5b1ab);--pine:light-dark(#1d4a3a,#14352b);--pine2:light-dark(#2b6650,#1f4a3c);--acc:light-dark(#cf4f37,#ff8f72);--card:light-dark(#f3f6f2,#152024);--line:light-dark(#dde4de,#263338);--sky1:light-dark(#ffd8bf,#1d2747);--sky2:light-dark(#fff6ee,#0e1519);--on:#f4f1ea}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Karla,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:650;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,4.4vw,48px)}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.hand{font-family:Caveat,cursive;font-size:24px;line-height:1.1;color:var(--acc)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 20px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--ink)}
+.btn.solid{background:var(--ink);color:var(--bg)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--sky2) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+nav .me{font-family:Fraunces,serif;font-weight:650;font-size:20px;text-decoration:none;margin-inline-end:auto}
+nav .links{display:flex;gap:18px;flex-wrap:wrap}
+nav .links a{text-decoration:none;color:var(--mut);font-weight:500}
+nav .links a:hover{color:var(--ink)}
+nav .btn{min-height:40px;padding:6px 16px}
+@media(max-width:720px){nav .links{display:none}}
+</style>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="me" href="#top">Dyumna Negi</a>
+    <div class="links"><a href="#work">Work</a><a href="#journey">Journey</a><a href="#stamps">Recognition</a><a href="#life">Off the clock</a><a href="#contact">Contact</a></div>
+    <a class="btn solid" href="/resume/Dyumna_Negi_Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+  </div>
+</nav>
+
+<style>
+.hero{background:linear-gradient(180deg,var(--sky1),var(--sky2) 70%);padding-bottom:0;position:relative}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,56px);align-items:end}
+.hero .txt{padding-bottom:clamp(32px,5vw,72px)}
+.hero h1{font-size:clamp(36px,5vw,56px);margin:10px 0 18px}
+.hero p.lead{font-size:19px;max-width:34em;color:var(--mut);margin:0 0 24px}
+.status{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15px;color:light-dark(#2b6650,#86d6ac)}
+.status i{width:10px;height:10px;border-radius:50%;background:#3aa76d;box-shadow:0 0 0 4px color-mix(in srgb,#3aa76d 25%,transparent)}
+.proof{display:flex;flex-wrap:wrap;gap:12px 32px;margin:0 0 28px;padding:0;list-style:none}
+.proof li{max-width:9em;line-height:1.3;color:var(--mut);font-size:15px}
+.proof b{display:block;font-family:Fraunces,serif;font-size:30px;color:var(--ink);line-height:1.1}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.scene svg{display:block;width:100%;height:auto}
+.scene text{font-family:Karla,sans-serif;font-size:15px;font-weight:700;fill:var(--ink)}
+.scene .sm{font-weight:500;font-size:13px;fill:var(--mut)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .txt{padding-bottom:8px}}
+</style>
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div class="txt">
+      <span class="status"><i></i>Open to software engineering internships</span>
+      <h1>Hi, I'm Dyumna. I build careful software for messy, real&#8209;world problems.</h1>
+      <p class="lead">Third-year student at IIIT Jabalpur. I work across machine learning and full-stack: hiring transparency, traffic forecasting, biomedical signals, and a drone that remembers its way.</p>
+      <ul class="proof">
+        <li><b>1000+</b>DSA solved</li>
+        <li><b>8.6</b>CGPA</li>
+        <li><b>15+</b>Projects built</li>
+      </ul>
+      <div class="ctas"><a class="btn solid" href="#work">See my work</a><a class="btn" href="#contact">Say hello</a></div>
+    </div>
+    <div class="scene" aria-label="Illustration: a trail through the hills marking milestones from Dehradun to today">
+      <svg viewBox="0 0 720 520" role="img">
+        <title>A hillside trail from Dehradun to today</title>
+        <defs>
+          <linearGradient id="r1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:light-dark(#c9b6c9,#3a3f63)"/><stop offset="1" style="stop-color:light-dark(#e6cfd0,#2a3152)"/></linearGradient>
+          <linearGradient id="r2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:light-dark(#8fa6a9,#26364b)"/><stop offset="1" style="stop-color:light-dark(#a9bcb8,#1f2d3e)"/></linearGradient>
+          <linearGradient id="r3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:light-dark(#4f7f6c,#1c3a33)"/><stop offset="1" style="stop-color:light-dark(#3d6b58,#17302a)"/></linearGradient>
+          <linearGradient id="r4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:light-dark(#24503f,#12271f)"/><stop offset="1" style="stop-color:light-dark(#1d4a3a,#0f211b)"/></linearGradient>
+        </defs>
+        <circle cx="520" cy="120" r="54" style="fill:light-dark(#ffb88c,#f3ead2)" opacity=".9"/>
+        <g style="fill:light-dark(transparent,#f3ead2)"><circle cx="90" cy="60" r="1.6"/><circle cx="200" cy="30" r="1.2"/><circle cx="330" cy="80" r="1.4"/><circle cx="640" cy="40" r="1.3"/><circle cx="410" cy="26" r="1"/></g>
+        <path d="M0 260 C80 210 130 230 190 190 C250 150 300 200 360 170 C430 135 470 150 540 110 C600 80 660 120 720 100 L720 520 L0 520Z" fill="url(#r1)"/>
+        <path d="M0 260 C70 250 110 255 150 240 L190 190 C230 205 260 220 300 210 L360 170 C390 185 420 190 470 170" fill="none" style="stroke:light-dark(#fff,#c9cde8)" stroke-width="2" opacity=".55"/>
+        <path d="M0 330 C90 290 150 300 220 270 C290 240 340 280 420 250 C500 220 560 250 630 225 C670 212 700 220 720 214 L720 520 L0 520Z" fill="url(#r2)"/>
+        <path d="M0 400 C80 370 160 380 240 350 C320 320 380 345 460 330 C540 315 610 330 720 300 L720 520 L0 520Z" fill="url(#r3)"/>
+        <g style="fill:light-dark(#1d4a3a,#0f211b)">
+          <path d="M60 392 l12 -34 l12 34z"/><path d="M80 388 l10 -28 l10 28z"/><path d="M560 334 l11 -30 l11 30z"/><path d="M582 330 l9 -24 l9 24z"/><path d="M650 318 l10 -28 l10 28z"/>
+        </g>
+        <path d="M0 470 C120 430 220 450 330 420 C440 392 540 420 720 380 L720 520 L0 520Z" fill="url(#r4)"/>
+        <path id="tpath" d="M70 500 C150 470 160 440 210 425 C280 405 300 380 300 352 C300 320 380 318 430 300 C480 282 470 250 520 238 C570 226 600 212 610 190" fill="none" style="stroke:light-dark(#fff6ee,#f3ead2)" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+        <g id="flags"></g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<style>
+.work{background:var(--bg)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:32px}
+.head p{color:var(--mut);max-width:34em;margin:0}
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.entry{background:var(--card);border-radius:22px;padding:clamp(20px,3vw,32px);display:flex;flex-direction:column;gap:12px}
+.entry .meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--mut);font-size:15px}
+.entry h3{font-size:clamp(24px,2.6vw,30px)}
+.entry .why{font-style:italic;font-family:Fraunces,serif;font-weight:500;font-size:18px;margin:0}
+.entry ul{margin:0;padding-left:20px;color:var(--ink)}
+.entry li{margin:4px 0}
+.nums{display:flex;flex-wrap:wrap;gap:8px 26px;margin:4px 0}
+.nums div{font-size:14px;color:var(--mut);line-height:1.25}
+.nums b{display:block;font-family:Fraunces,serif;font-size:28px;color:var(--acc)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:13px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--mut)}
+.lnk{display:flex;gap:16px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+.lnk a{font-weight:700;text-decoration-thickness:2px;text-underline-offset:4px;min-height:32px;display:inline-flex;align-items:center}
+.more{margin-top:40px}
+.more h3{font-size:24px;margin-bottom:12px}
+.mrow{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,2fr) auto;gap:6px 20px;padding:16px 0;border-top:1px solid var(--line);align-items:baseline}
+.mrow b{font-family:Fraunces,serif;font-weight:650;font-size:19px}
+.mrow span{color:var(--mut)}
+.mrow a{font-weight:700}
+.entry:last-child:nth-child(odd){grid-column:1/-1}
+@media(max-width:820px){.feat{grid-template-columns:minmax(0,1fr)}.mrow{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band work" id="work">
+  <div class="wrap">
+    <div class="head"><h2>Selected work</h2><p>Each one started with a problem someone actually has. Here's what I built and what it achieved.</p></div>
+    <div class="feat" id="feat"></div>
+    <div class="more"><h3>More from the workbench</h3><div id="more"></div></div>
+  </div>
+</section>
+
+<style>
+.journey{background:var(--pine);color:var(--on)}
+.journey h2{color:var(--on)}
+.journey .head p{color:#c9d8cf}
+.trail{list-style:none;margin:0;padding:0;position:relative}
+.trail::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;border-left:3px dotted #9fc2b0}
+.trail li{position:relative;padding:0 0 26px 44px;display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:4px 20px}
+.trail li::before{content:"";position:absolute;left:3px;top:6px;width:19px;height:19px;border-radius:50%;background:var(--pine);border:3px solid #f4f1ea}
+.trail li.now::before{background:var(--acc);border-color:var(--acc)}
+.trail .when{font-weight:700;color:#f6c9b8}
+.trail .what b{font-family:Fraunces,serif;font-weight:650;font-size:20px;display:block}
+.trail .what span{color:#c9d8cf}
+@media(max-width:600px){.trail li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band journey" id="journey">
+  <div class="wrap">
+    <div class="head"><h2>The route so far</h2><p>From board exams in Dehradun to research and national hackathons, one milestone at a time.</p></div>
+    <ol class="trail" id="trail"></ol>
+  </div>
+</section>
+
+<style>
+.stamps{background:var(--bg)}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:22px}
+.stamp{--c:var(--pine2);position:relative;background:var(--c);color:#fff;padding:24px 20px 20px;border:8px dotted var(--bg);min-height:176px;display:flex;flex-direction:column;justify-content:space-between}
+.stamp:nth-child(4n+2){--c:#c4523b}.stamp:nth-child(4n+3){--c:#6a5aa8}.stamp:nth-child(4n+4){--c:#b7802a}
+.stamp b{font-family:Fraunces,serif;font-size:34px;line-height:1}
+.stamp span{font-weight:700;line-height:1.3}
+.stamp small{font-size:14px;opacity:.9}
+.stamp::after{content:"";position:absolute;inset:6px;border:1.5px solid rgba(255,255,255,.45);border-radius:3px;pointer-events:none}
+</style>
+<section class="band stamps" id="stamps">
+  <div class="wrap">
+    <div class="head"><h2>Stamps in the passport</h2><p>Hackathons, rankings and programmes I've been selected for.</p></div>
+    <div class="sgrid" id="sgrid"></div>
+  </div>
+</section>
+
+<style>
+.kit{background:var(--card)}
+.kgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px 40px}
+.kgrid h3{font-size:20px;margin-bottom:10px}
+.kgrid p{margin:0;color:var(--mut)}
+</style>
+<section class="band kit" id="kit">
+  <div class="wrap">
+    <div class="head"><h2>What's in my toolkit</h2><p>The things I reach for, grouped by what they're for.</p></div>
+    <div class="kgrid" id="kgrid"></div>
+  </div>
+</section>
+
+<style>
+.life{background:linear-gradient(180deg,var(--sky2),var(--sky1))}
+.lgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
+.hob{background:var(--bg);border-radius:20px;padding:22px 18px;display:flex;flex-direction:column;gap:10px;box-shadow:0 10px 30px -18px rgba(40,30,20,.5)}
+.hob svg{width:52px;height:52px}
+.hob h3{font-size:22px}
+.hob p{margin:0;color:var(--mut);font-size:16px}
+.life .hand{margin-top:26px;font-size:28px}
+@media(max-width:980px){.lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.lgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band life" id="life">
+  <div class="wrap">
+    <div class="head"><h2>Off the clock</h2><p>The parts of me that don't fit on a résumé, but shape how I work.</p></div>
+    <div class="lgrid" id="lgrid"></div>
+    <p class="hand">Ask me about the last place I travelled to. It's usually a long answer.</p>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--pine);color:var(--on)}
+.post{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:0;background:light-dark(#fffdf8,#1a2622);color:var(--ink);border-radius:18px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.post .l{padding:clamp(24px,4vw,48px);border-right:2px dashed var(--line)}
+.post .l h2{margin-bottom:14px}
+.post .l p{color:var(--mut);max-width:30em}
+.post .l .hand{font-size:32px;margin-top:18px}
+.post .r{padding:clamp(24px,4vw,48px);display:flex;flex-direction:column;gap:14px;position:relative}
+.post .r .pm{position:absolute;top:22px;right:22px;width:78px;height:92px;border:2px solid var(--acc);border-radius:4px;display:grid;place-items:center;text-align:center;color:var(--acc);font:700 13px/1.2 Karla,sans-serif;transform:rotate(4deg)}
+.addr{display:flex;flex-direction:column;gap:2px;border-bottom:1.5px solid var(--line);padding:8px 0}
+.addr small{color:var(--mut);font-size:14px}
+.addr a,.addr span{font-weight:700;font-size:18px;overflow-wrap:anywhere}
+#copy{align-self:start;min-height:44px;padding:8px 18px;border-radius:999px;border:2px solid var(--ink);background:transparent;color:var(--ink);font:700 16px Karla,sans-serif;cursor:pointer}
+@media(max-width:820px){.post{grid-template-columns:minmax(0,1fr)}.post .l{border-right:0;border-bottom:2px dashed var(--line)}}
+footer{background:var(--pine);color:#c9d8cf;text-align:center;padding:0 16px 36px;font-size:15px}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div class="post">
+      <div class="l">
+        <h2>Write to me</h2>
+        <p>I'm looking for software engineering internships where I can work on real systems with people who care about doing them well. If that's your team, or you just want to talk about a project, I'd love to hear from you.</p>
+        <div class="hand">— Dyumna</div>
+      </div>
+      <div class="r">
+        <div class="pm">IIIT<br>Jabalpur<br>2028</div>
+        <div class="addr"><small>Email</small><span id="mail">dyumna.negi1@gmail.com</span></div>
+        <button id="copy" type="button">Copy email</button>
+        <div class="addr"><small>LinkedIn</small><a target="_blank" rel="noopener" href="https://linkedin.com/in/dyumna-negi">linkedin.com/in/dyumna-negi</a></div>
+        <div class="addr"><small>GitHub</small><a target="_blank" rel="noopener" href="https://github.com/dyumna11">github.com/dyumna11</a></div>
+        <div class="addr"><small>LeetCode</small><a target="_blank" rel="noopener" href="https://leetcode.com/u/DyuNgi/">leetcode.com/u/DyuNgi</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer>Made with care in the hills and the hostel. © 2026 Dyumna Negi</footer>
+
+<script>
+{
+const feat=[
+ {t:"ClearHire",m:"Hiring transparency platform",why:"Most rejected candidates never learn why.",pts:["Turns job descriptions into versioned, weighted evaluation rubrics.","Maps assessment scores to the recruiter's criteria and writes explainable feedback, without exposing confidential questions.","FastAPI and PostgreSQL with Gemini; JWT auth and assessment-bound SHA-256 tokens."],nums:[],tags:["React","FastAPI","PostgreSQL","Gemini API"],links:[["Live demo","https://clear-hire-pied.vercel.app/"],["Code","https://github.com/dyumna11/clear-hire"]]},
+ {t:"Myntra Resell",m:"Myntra HackerRamp 2026 · team project",why:"Reselling clothes you no longer wear should take one click.",pts:["Built one-click resale listings that pull in the buyer's purchase history and product details automatically.","Worked on the AI product verification pipeline: catalogue matching with YOLOv8 and DINOv2, OCR, and colour checks."],nums:[["Top 100","of 56,000+ participants"]],tags:["React","TypeScript","FastAPI","Supabase","YOLOv8","DINOv2"],links:[["Code","https://github.com/sameeksha-87/myntra-resell"]]},
+ {t:"ParkWise AI",m:"Traffic analytics · 2026",why:"Illegal parking quietly chokes city junctions.",pts:["Analysed 25K+ parking violation records to find where and when congestion starts.","HDBSCAN clustering for hotspots, LightGBM to forecast them, and a NetworkX graph to model spillover between junctions."],nums:[["25K+","records analysed"],["77","hotspots found"],["83%","prediction accuracy"]],tags:["Python","LightGBM","HDBSCAN","NetworkX"],links:[["Code","https://github.com/dyumna11/parkwise-ai"]]},
+ {t:"AI Resume Analyzer",m:"AI tool for job seekers",why:"Job seekers rarely learn why a résumé gets filtered out.",pts:["Scores résumés for ATS fit and matches them to job descriptions semantically with Sentence Transformers, flagging skill gaps.","Uses Gemini to suggest résumé improvements, generate interview questions and export PDF reports."],nums:[],tags:["React","FastAPI","Gemini API","Sentence Transformers"],links:[["Code","https://github.com/dyumna11/resume-analyzer"]]},
+ {t:"Autonomous drone navigation",m:"Robotics",why:"Fly a route once, and let the drone remember it.",pts:["Records GPS waypoints during a manual flight, then replays the route autonomously.","Talks to the autopilot over MAVLink using DroneKit, with telemetry logging along the way."],nums:[],tags:["Python","DroneKit","MAVLink","GPS"],links:[["Code","https://github.com/dyumna11/autonomous-drone"]]}
+];
+const more=[
+ ["VCG signal compression","Research paper under review: low-rank matrix completion for compressing and reconstructing heart (VCG) signals, reaching 30× compression at 5% reconstruction error.",""],
+ ["Traffic demand forecasting","CatBoost model with geohash and cyclical time features for smart traffic signals; R² of 0.95.","https://github.com/dyumna11/traffic-forecasting"],
+ ["Synclogue","LinkedIn CoachIn hackathon: burnout and productivity signals from GitHub activity.","https://github.com/dyumna11/SyncLogue"],
+ ["Medical reminder system","MERN app with scheduled email reminders (Node-Cron and Resend) and JWT auth.","https://github.com/dyumna11/medical-reminder"]
+];
+const trail=[
+ ["2022","ICSE, 98.8%","City rank 11 and third in school, St. Joseph's Academy, Dehradun"],
+ ["2024","ISC, 94.75%","Top 3% of the batch"],
+ ["Aug 2024","IIIT Jabalpur","B.Tech in Electronics and Communication, CGPA 8.6"],
+ ["2024","LinkedIn CoachIn and GSSoC","Mentee among the top 100 of 21,000+; open-source contributions"],
+ ["Jul 2026","Myntra HackerRamp","Top 100 of 56,000+ with an AI resale marketplace"],
+ ["2026","First research paper","VCG signal compression, under review"],
+ ["Now","Third year","Building, competing and looking for an internship","now"]
+];
+const stamps=[
+ ["Top 100","Myntra HackerRamp","of 56,000+ participants"],
+ ["1,874","LeetCode Knight","top 5.5% of contestants"],
+ ["Top 100","LinkedIn CoachIn","of 21,000+ applicants"],
+ ["Top 500","HackerRank Orchestrate","AI hackathon"],
+ ["Top 10%","Adobe University Hackathon","reached Round 2"],
+ ["Top 17%","Flipkart GridLock","Round 2 of 10,000+ teams"],
+ ["Top 23%","Amazon ML Summer School","shortlisted, 2026"],
+ ["1,000+","DSA problems","LeetCode, Codeforces, CodeChef (1,590)"],
+ ["Top 25","CodeRumble 3.0","ICPC-style contest"]
+];
+const kit=[
+ ["Languages","C++, Java, Python, JavaScript, SQL"],
+ ["Building products","React, TypeScript, Node.js, Express, FastAPI, REST APIs"],
+ ["Data and ML","Scikit-learn, LightGBM, CatBoost, YOLOv8, DINOv2, Sentence Transformers, OpenCV, Pandas, NumPy"],
+ ["Storing things","PostgreSQL, MongoDB, Supabase"],
+ ["Foundations","Data structures and algorithms, OOP, operating systems, computer networks, DBMS"],
+ ["Everyday tools","Git, GitHub, Postman, VS Code, Linux"]
+];
+const I={
+ travel:'<path d="M8 40 L26 14 L36 28 L42 20 L52 40Z" fill="var(--pine2)"/><circle cx="42" cy="12" r="5" fill="var(--acc)"/><path d="M4 44h52" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/>',
+ write:'<path d="M12 46 L16 34 L40 10 L48 18 L24 42Z" fill="var(--acc)"/><path d="M12 46 L16 34 L24 42Z" fill="var(--ink)"/><path d="M10 52h36" stroke="var(--pine2)" stroke-width="3" stroke-linecap="round"/>',
+ read:'<path d="M6 14 Q18 10 30 16 V48 Q18 42 6 46Z" fill="var(--pine2)"/><path d="M54 14 Q42 10 30 16 V48 Q42 42 54 46Z" fill="var(--acc)"/>',
+ dance:'<circle cx="32" cy="10" r="6" fill="var(--ink)"/><path d="M32 18 L28 34 L18 52 M28 34 L40 50 M30 22 L16 16 M31 22 L48 26" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M24 30 Q30 44 40 34Z" fill="var(--acc)"/>',
+ sing:'<rect x="22" y="6" width="18" height="26" rx="9" fill="var(--pine2)"/><path d="M16 26 Q31 46 46 26 M31 40 V52 M22 52h18" stroke="var(--ink)" stroke-width="3.5" stroke-linecap="round" fill="none"/><path d="M50 10 v12 a3 3 0 1 1 -2 -3" stroke="var(--acc)" stroke-width="3" fill="none"/>'
+};
+const life=[
+ ["travel","Travelling","New places, new people, and problems I'd never have noticed from my desk."],
+ ["write","Writing","Clear sentences are clean code for people. I enjoy getting both right."],
+ ["read","Reading","Books are how I borrow other people's experience, one chapter at a time."],
+ ["dance","Dancing","The best way I know to switch off a busy brain after a long day of debugging."],
+ ["sing","Singing","Mostly for joy, occasionally for an audience."]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('feat').innerHTML=feat.map(p=>`<article class="entry">
+ <div class="meta"><span>${esc(p.m)}</span></div><h3>${esc(p.t)}</h3><p class="why">${esc(p.why)}</p>
+ <ul>${p.pts.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+ ${p.nums.length?`<div class="nums">${p.nums.map(([n,l])=>`<div><b>${esc(n)}</b>${esc(l)}</div>`).join('')}</div>`:''}
+ <div class="tags">${p.tags.map(x=>`<span>${esc(x)}</span>`).join('')}</div>
+ ${p.links.length?`<div class="lnk">${p.links.map(([l,u])=>`<a target="_blank" rel="noopener" href="${esc(u)}">${esc(l)} →</a>`).join('')}</div>`:''}
+</article>`).join('');
+document.getElementById('more').innerHTML=more.map(([t,d,u])=>`<div class="mrow"><b>${esc(t)}</b><span>${esc(d)}</span>${u?`<a target="_blank" rel="noopener" href="${esc(u)}">Code →</a>`:'<span>Under review</span>'}</div>`).join('');
+document.getElementById('trail').innerHTML=trail.map(([w,t,d,c])=>`<li class="${c||''}"><span class="when">${esc(w)}</span><div class="what"><b>${esc(t)}</b><span>${esc(d)}</span></div></li>`).join('');
+document.getElementById('sgrid').innerHTML=stamps.map(([n,t,s])=>`<div class="stamp"><b>${esc(n)}</b><div><span>${esc(t)}</span><br><small>${esc(s)}</small></div></div>`).join('');
+document.getElementById('kgrid').innerHTML=kit.map(([h,p])=>`<div><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('');
+document.getElementById('lgrid').innerHTML=life.map(([k,h,p])=>`<div class="hob"><svg viewBox="0 0 60 60" aria-hidden="true">${I[k]}</svg><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('');
+const flags=[[70,500,"Dehradun","where it began"],[210,425,"IIIT Jabalpur","2024"],[300,352,"LinkedIn CoachIn","Top 100 of 21,000+"],[430,300,"Myntra HackerRamp","Jul 2026"],[610,190,"Today","third year"]];
+document.getElementById('flags').innerHTML=flags.map(([x,y,a,b],i)=>{const right=i<4?x>400:false;const L=i===4||i===2;const tx=L?x-8:x+14;const anchor=L?'end':'start';return `<g><path d="M${x} ${y} V${y-34}" stroke="var(--ink)" stroke-width="2.5"/><path d="M${x} ${y-34} L${x+20} ${y-28} L${x} ${y-22}Z" fill="${i===4?'var(--acc)':'#f4f1ea'}" stroke="var(--ink)" stroke-width="1.5"/><circle cx="${x}" cy="${y}" r="5" fill="var(--acc)"/><text x="${tx}" y="${y-44}" text-anchor="${anchor}" style="paint-order:stroke;stroke:light-dark(#fff6ee,#0e1519);stroke-width:5px">${esc(a)}</text><text class="sm" x="${tx}" y="${y-26}" text-anchor="${anchor}" style="paint-order:stroke;stroke:light-dark(#fff6ee,#0e1519);stroke-width:4px">${esc(b)}</text></g>`}).join('');
+const btn=document.getElementById('copy');
+btn.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('dyumna.negi1@gmail.com');btn.textContent='Copied';}catch(e){btn.textContent='Select the email above to copy';}setTimeout(()=>btn.textContent='Copy email',2200);});
+}
+</script>
+</body>
+</html>
